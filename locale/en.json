@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SearXNG search",
+    "description": "Routes the web_search tool through your self-hosted SearXNG instance (JSON API). Requires baseURL and, when the instance is protected, an Authorization authHeader."
+  }
+}

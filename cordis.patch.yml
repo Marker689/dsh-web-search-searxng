@@ -1,0 +1,5 @@
+# Registers the SearXNG-backed search provider row. Configure baseURL and
+# authHeader for this row in the profile's cordis.patch.yml.
+- insert:
+    - id: web-search-searxng
+      name: '@marker689/dsh-web-search-searxng'

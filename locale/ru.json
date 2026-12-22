@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Поиск SearXNG",
+    "description": "Направляет инструмент web_search в ваш самостоятельно размещённый экземпляр SearXNG (JSON API). Требует baseURL и, если экземпляр защищён, заголовок авторизации authHeader."
+  }
+}
