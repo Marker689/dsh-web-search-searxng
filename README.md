@@ -16,7 +16,15 @@ It is meant for instances protected by HTTP Basic auth (or any custom
 - SearXNG with JSON output enabled in `search.formats`
 - No npm dependencies and no build step
 
-## Install from GitHub
+## Install
+
+From npm (recommended):
+
+```sh
+dsh plugin --profile web add @marker689/dsh-web-search-searxng
+```
+
+Or directly from GitHub:
 
 ```sh
 dsh plugin --profile web add github:Marker689/dsh-web-search-searxng
