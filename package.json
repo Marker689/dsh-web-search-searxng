@@ -1,6 +1,6 @@
 {
   "name": "@marker689/dsh-web-search-searxng",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SearXNG-backed search provider for the DeepSeek Harness web seam (ctx.web)",
   "type": "module",
   "license": "MIT",
