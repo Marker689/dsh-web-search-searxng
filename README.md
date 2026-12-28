@@ -11,7 +11,8 @@ It is meant for instances protected by HTTP Basic auth (or any custom
 
 ## Compatibility
 
-- DSH `0.3.x` (`engines.dsh: ^0.3.0-rc.2`), tested on `0.3.0-rc.2`
+- DSH `>=0.3.0-rc.2` (`engines.dsh`), tested on `0.3.0-rc.2`; the
+  `ctx.web.registerSearchProvider` API is unchanged in `0.4.0-rc.1`
 - Node.js 20+ (uses global `fetch`, `AbortSignal.timeout`, `AbortSignal.any`)
 - SearXNG with JSON output enabled in `search.formats`
 - No npm dependencies and no build step
